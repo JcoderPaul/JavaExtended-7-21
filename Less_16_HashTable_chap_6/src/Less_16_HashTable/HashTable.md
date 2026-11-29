@@ -97,3 +97,30 @@ public class Hashtable<K,V>
 - `Object remove(Object key)` - Удаляет ключ и его значение. Возвращает значение, связанное с ключом. Если ключ отсутствует в хэш-таблице, возвращается нулевой объект.
 - `int size()` - Возвращает количество записей в хэш-таблице.
 - `String toString()` - Возвращает строковый эквивалент хэш-таблицы.
+
+---
+**Доп. материалы:**
+- [Hashtable in Java](https://www.geeksforgeeks.org/java/hashtable-in-java/)
+- [An Introduction to Java.util.Hashtable Class](https://www.baeldung.com/java-hash-table)
+- [Java Hashtable: Why It Is Legacy and What to Use Instead](https://howtodoinjava.com/java/collections/hashtable-class/)
+- [Java Hashtable](https://codegym.cc/groups/posts/218-what-is-hashtable-java-hashtable-with-examples)
+- [Hashtable in Java](https://javatrainingschool.com/hashtable-in-java/)
+- [Java Hash Tables — Best Practices and Common Problems](https://medium.com/@AlexanderObregon/mastering-java-hash-tables-best-practices-and-common-pitfalls-c0ea0b99a1c0)
+- []()
+- []()
+- []()
+- []()
+- []()
+- []()
+- []()
+- []()
+- []()
+- []()
+
+---
+**Авторы на Medium:**
+- [Alexander Obregon](https://medium.com/@AlexanderObregon)
+- [Aditya Harendra Mall](https://medium.com/@adityaharendramall)
+- [Pratik T](https://medium.com/@pratik.941)
+- [Alex Klimenko](https://medium.com/@alxkm)
+- [Oleksandr Klymenko GitHub](https://github.com/alxkm)
