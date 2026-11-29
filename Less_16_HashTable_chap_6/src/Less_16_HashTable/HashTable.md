@@ -100,22 +100,17 @@ public class Hashtable<K,V>
 
 ---
 **Доп. материалы:**
-- [Hashtable in Java](https://www.geeksforgeeks.org/java/hashtable-in-java/)
-- [An Introduction to Java.util.Hashtable Class](https://www.baeldung.com/java-hash-table)
-- [Java Hashtable: Why It Is Legacy and What to Use Instead](https://howtodoinjava.com/java/collections/hashtable-class/)
+- [Hashtable in Java **(from geeksforgeeks.org)**](https://www.geeksforgeeks.org/java/hashtable-in-java/)
+- [An Introduction to Java.util.Hashtable Class **(from baeldung.com)**](https://www.baeldung.com/java-hash-table)
+- [Java Hashtable: Why It Is Legacy and What to Use Instead **(from howtodoinjava.com)**](https://howtodoinjava.com/java/collections/hashtable-class/)
 - [Java Hashtable](https://codegym.cc/groups/posts/218-what-is-hashtable-java-hashtable-with-examples)
 - [Hashtable in Java](https://javatrainingschool.com/hashtable-in-java/)
-- [Java Hash Tables — Best Practices and Common Problems](https://medium.com/@AlexanderObregon/mastering-java-hash-tables-best-practices-and-common-pitfalls-c0ea0b99a1c0)
-- []()
-- []()
-- []()
-- []()
-- []()
-- []()
-- []()
-- []()
-- []()
-- []()
+- [Java Hash Tables — Best Practices and Common Problems **(from medium.com)**](https://medium.com/@AlexanderObregon/mastering-java-hash-tables-best-practices-and-common-pitfalls-c0ea0b99a1c0)
+- [Hash Table - Data Structure **(from interviewcake.com)**](https://www.interviewcake.com/concept/java/hash-map)
+- [Hashtable in java with example](https://beginnersbook.com/2014/07/hashtable-in-java-with-example/)
+- [Hashtable in Java: Working, Methods and Example Programs](https://codingnotes.it.com/hashtable-in-java/)
+- [Java - The Hashtable Class](https://www.tutorialspoint.com/java/java_hashtable_class.htm)
+- [Hashing and Hash Tables (PDF) **(from joannakl.github.io)**](https://joannakl.github.io/cs102_f17/notes/lecture9_HashTables.pdf)
 
 ---
 **Авторы на Medium:**
