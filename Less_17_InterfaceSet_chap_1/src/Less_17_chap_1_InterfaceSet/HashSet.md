@@ -1,3 +1,29 @@
+- [`Class HashSet<E>`](https://docs.oracle.com/javase/8/docs/api/java/util/HashSet.html)
+
+---
+### Класс HashSet
+
+```
+  java.lang.Object
+    java.util.AbstractCollection<E>
+      java.util.AbstractSet<E>
+        java.util.HashSet<E>
+```
+
+**Пакет:** [java.util](https://docs.oracle.com/javase/8/docs/api/java/util/package-summary.html)
+
+**Типовые параметры:** **E**- тип элементов, поддерживаемых этим набором
+
+**Все реализованные интерфейсы:** [Serializable](https://docs.oracle.com/javase/8/docs/api/java/io/Serializable.html) , [Cloneable](https://docs.oracle.com/javase/8/docs/api/java/lang/Cloneable.html) , [`Iterable <E>`](https://docs.oracle.com/javase/8/docs/api/java/lang/Iterable.html), [`Collection <E>`](https://docs.oracle.com/javase/8/docs/api/java/util/Collection.html), [`Set <E>`](https://docs.oracle.com/javase/8/docs/api/java/util/Set.html)
+
+**Известные подклассы:** [JobStateReasons](https://docs.oracle.com/javase/8/docs/api/javax/print/attribute/standard/JobStateReasons.html) , [LinkedHashSet](https://docs.oracle.com/javase/8/docs/api/java/util/LinkedHashSet.html)
+
+```java
+  public class HashSet<E>
+    extends AbstractSet<E>
+      implements Set<E>, Cloneable, Serializable
+```
+
 Обобщенный класс HashSet представляет хеш-таблицу. Он наследует свой функционал от класса AbstractSet,
 а также реализует интерфейс Set.
 
