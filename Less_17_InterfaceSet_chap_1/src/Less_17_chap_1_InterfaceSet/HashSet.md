@@ -99,15 +99,15 @@
 - [HashSet и интерфейс Set в Java](https://javarush.com/groups/posts/2147-hashset-v-java)
 
 ---
-**Article set about Collection:**
-- [Mastering Data Structures in Java — Part 1: Arrays](https://dev.to/mohamad_mhana/mastering-data-structures-in-java-part-1-arrays-2ia3)
-- [Mastering Data Structures in Java — Part 2: ArrayList](https://dev.to/mohamad_mhana/mastering-data-structures-in-java-part-2-arraylist-1co5)
+**Article set about Collection (from dev.to):**
+- [Mastering Data Structures in Java - Part 1: Arrays](https://dev.to/mohamad_mhana/mastering-data-structures-in-java-part-1-arrays-2ia3)
+- [Mastering Data Structures in Java - Part 2: ArrayList](https://dev.to/mohamad_mhana/mastering-data-structures-in-java-part-2-arraylist-1co5)
 - [Mastering Data Structures in Java - Part 3: LinkedList](https://dev.to/mohamad_mhana/mastering-data-structures-in-java-linkedlist-part-3-3dmm)
-- [Mastering Data Structures in Java — Part 4: Stack](https://dev.to/mohamad_mhana/mastering-data-structures-in-java-part-3-stack-3p7g)
-- [Mastering Data Structures in Java — Part 5: Queue](https://dev.to/mohamad_mhana/mastering-data-structures-in-java-part-4-queue-2o5g)
-- [Mastering Data Structures in Java — Part 6: HashSet](https://dev.to/mohamad_mhana/mastering-data-structures-in-java-part-6-hashset-4c0c)
+- [Mastering Data Structures in Java - Part 4: Stack](https://dev.to/mohamad_mhana/mastering-data-structures-in-java-part-3-stack-3p7g)
+- [Mastering Data Structures in Java - Part 5: Queue](https://dev.to/mohamad_mhana/mastering-data-structures-in-java-part-4-queue-2o5g)
+- [Mastering Data Structures in Java - Part 6: HashSet](https://dev.to/mohamad_mhana/mastering-data-structures-in-java-part-6-hashset-4c0c)
 - [Mastering Data Structures in Java - Part 7: HashMap](https://dev.to/mohamad_mhana/mastering-data-structures-in-java-part-7-hashmap-2pdm)
-- [Mastering Data Structures in Java — Part 8: TreeMap](https://dev.to/mohamad_mhana/mastering-data-structures-in-java-part-8-treemap-1mb)
+- [Mastering Data Structures in Java - Part 8: TreeMap](https://dev.to/mohamad_mhana/mastering-data-structures-in-java-part-8-treemap-1mb)
 
 ---
 **Авторы на DEV.TO**
