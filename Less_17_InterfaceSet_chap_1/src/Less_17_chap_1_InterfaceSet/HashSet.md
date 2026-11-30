@@ -97,3 +97,25 @@
 - [A Guide to HashSet in Java **(from baeldung.com)**](https://www.baeldung.com/java-hashset)
 - [HashSet in java](https://javatrainingschool.com/hashset-in-java/)
 - [HashSet и интерфейс Set в Java](https://javarush.com/groups/posts/2147-hashset-v-java)
+
+---
+**Article set about Collection:**
+- [Mastering Data Structures in Java — Part 1: Arrays](https://dev.to/mohamad_mhana/mastering-data-structures-in-java-part-1-arrays-2ia3)
+- [Mastering Data Structures in Java — Part 2: ArrayList](https://dev.to/mohamad_mhana/mastering-data-structures-in-java-part-2-arraylist-1co5)
+- [Mastering Data Structures in Java - Part 3: LinkedList](https://dev.to/mohamad_mhana/mastering-data-structures-in-java-linkedlist-part-3-3dmm)
+- [Mastering Data Structures in Java — Part 4: Stack](https://dev.to/mohamad_mhana/mastering-data-structures-in-java-part-3-stack-3p7g)
+- [Mastering Data Structures in Java — Part 5: Queue](https://dev.to/mohamad_mhana/mastering-data-structures-in-java-part-4-queue-2o5g)
+- [Mastering Data Structures in Java — Part 6: HashSet](https://dev.to/mohamad_mhana/mastering-data-structures-in-java-part-6-hashset-4c0c)
+- [Mastering Data Structures in Java - Part 7: HashMap](https://dev.to/mohamad_mhana/mastering-data-structures-in-java-part-7-hashmap-2pdm)
+- [Mastering Data Structures in Java — Part 8: TreeMap](https://dev.to/mohamad_mhana/mastering-data-structures-in-java-part-8-treemap-1mb)
+
+---
+**Авторы на DEV.TO**
+- [Mohammed mhanna](https://dev.to/mohamad_mhana)
+
+---
+**Авторы на Medium:**
+- [Aditya Harendra Mall](https://medium.com/@adityaharendramall)
+- [Pratik T](https://medium.com/@pratik.941)
+- [Alex Klimenko](https://medium.com/@alxkm)
+- [Oleksandr Klymenko GitHub](https://github.com/alxkm)
