@@ -1,4 +1,4 @@
-- [`Interface Set<E>`]()
+- [`Interface Set<E>`](https://docs.oracle.com/javase/8/docs/api/java/util/Set.html)
 
 ---
 ### Интерфейс Set
@@ -71,20 +71,29 @@ Set также усиливает до предела имплементацию
 
 ---
 **Доп. материалы:**
-- []()
-- []()
-- []()
-- []()
-- []()
-- []()
-- []()
-- []()
-- []()
-- []()
-- []()
-- []()
-- []()
-- []()
-- []()
-- []()
-- []()
+- [`Interface Set<E>` **(by ORACLE)**](https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/Set.html)
+- [Set in Java **(by geeksforgeeks.org)**](https://www.geeksforgeeks.org/java/set-in-java/)
+- [Exploring the Set Interface in Java **(by medium.com)**](https://medium.com/@pratik.941/exploring-the-set-interface-in-java-5dcefd83771f)
+- [Java Set **(by w3schools.com)**](https://www.w3schools.com/java/java_set.asp)
+- [Java Set Interface](https://www.programiz.com/java-programming/set)
+- [Set in Java](https://dev.to/neelakandan_ravi/set-in-java-fb7)
+- [Java - Set Interface **(by tutorialspoint.com)**](https://www.tutorialspoint.com/java/java_set_interface.htm)
+- [Java Set **(by jenkov.com)**](https://jenkov.com/tutorials/java-collections/set.html)
+- [Java Set Tutorial with Examples **(by o7planning.org)**](https://o7planning.org/13453/java-set)
+- [Java Set Example (with video) **(by javacodegeeks.com)**](https://examples.javacodegeeks.com/java-set-example/)
+- [Generic Set In Java **(by geeksforgeeks.org)**](https://www.geeksforgeeks.org/java/generic-set-in-java/)
+- [Интерфейс Set и хеш-таблицы HashSet](https://metanit.com/java/tutorial/5.4.php)
+- [HashSet и интерфейс Set в Java](https://javarush.com/groups/posts/2147-hashset-v-java)
+- [Java Set Collection Tutorial and Examples **(by codejava.net)**](https://www.codejava.net/java-core/collections/java-set-collection-tutorial-and-examples)
+
+---
+**Авторы на Medium:**
+- [Alexander Obregon](https://medium.com/@AlexanderObregon)
+- [Aditya Harendra Mall](https://medium.com/@adityaharendramall)
+- [Pratik T](https://medium.com/@pratik.941)
+- [Alex Klimenko](https://medium.com/@alxkm)
+- [Oleksandr Klymenko GitHub](https://github.com/alxkm)
+
+---
+**Авторы на DEV.TO**
+- [Mohammed mhanna](https://dev.to/mohamad_mhana)
