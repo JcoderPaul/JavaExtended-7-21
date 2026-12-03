@@ -22,62 +22,101 @@ public class TreeSet<E>
     implements NavigableSet <E>, Cloneable , Serializable
 ```
 
+Реализация [NavigableSet](https://docs.oracle.com/javase/8/docs/api/java/util/NavigableSet.html) основана на [TreeMap](https://docs.oracle.com/javase/8/docs/api/java/util/TreeMap.html). 
+Элементы упорядочиваются либо в соответствии с их [естественным порядком](https://docs.oracle.com/javase/8/docs/api/java/lang/Comparable.html), либо с помощью параметра, [Comparator](https://docs.oracle.com/javase/8/docs/api/java/util/Comparator.html) предоставленного при создании объекта, в зависимости от используемого конструктора. 
 
+Данная реализация гарантирует логарифмическую временную стоимость (log(n)) для основных операций ( add, removeи contains).
 
+**Обратите внимание**, что порядок, поддерживаемый множеством (независимо от того, предоставлен ли явный компаратор), должен соответствовать принципу равенства , чтобы корректно реализовать
+Set интерфейс. (*См. Comparable или Comparatorдля точного определения принципа соответствия принципу равенства.*) Это объясняется тем, что Set интерфейс определяется через операцию equals, но
+TreeSet экземпляр выполняет все сравнения элементов, используя свой метод compareTo (или compare), поэтому два элемента, которые считаются равными этим методом, с точки зрения множества, 
+равны. Поведение множества является корректно определенным, даже если его порядок не соответствует принципу равенства; оно просто не подчиняется общему контракту интерфейса Set.
 
+**Обратите внимание, что данная реализация не синхронизирована.** Если несколько потоков одновременно обращаются к набору данных в виде дерева, и хотя бы один из потоков изменяет этот набор, 
+необходимо выполнить внешнюю синхронизацию. Обычно это достигается путем синхронизации с некоторым объектом, который естественным образом инкапсулирует набор данных. Если такого объекта не 
+существует, набор данных следует «обернуть» с помощью соответствующего [Collections.synchronizedSortedSet](https://docs.oracle.com/javase/8/docs/api/java/util/Collections.html#synchronizedSortedSet-java.util.SortedSet-) метода. Лучше всего это делать во время создания набора данных, чтобы предотвратить случайный несинхронизированный доступ к нему:
 
+```java
+   SortedSet s = Collections.synchronizedSortedSet(new TreeSet(...));
+```
+   
+Итераторы, возвращаемые iterator методом этого класса, *являются быстродействующими (fail-fast)*: если множество изменяется в любое время после создания итератора, любым способом, кроме как 
+через собственный remove метод итератора, итератор выбросит исключение [ConcurrentModificationException](https://docs.oracle.com/javase/8/docs/api/java/util/ConcurrentModificationException.html). 
+Таким образом, при одновременном изменении итератор быстро и корректно завершает работу, а не рискует столкнуться с произвольным, недетерминированным поведением в неопределенный момент в будущем.
 
+Следует отметить, что быстрое реагирование итератора на ошибки не может быть гарантировано, поскольку, как правило, невозможно дать какие-либо строгие гарантии при наличии несинхронизированных 
+одновременных изменений. Итераторы с быстрым реагированием на ошибки генерируют исключения ConcurrentModificationException по мере возможности. Поэтому было бы неправильно писать программу, 
+корректность которой зависит от этого исключения: *быстрое реагирование итераторов на ошибки следует использовать только для обнаружения ошибок.*
 
+Этот класс является частью [Java Collections Framework](https://docs.oracle.com/javase/8/docs/technotes/guides/collections/index.html).
 
-***********!!! TreeSet !!!****************************************************************************
-Обобщенный класс TreeSet<E> представляет структуру данных в виде дерева, в котором все объекты хранятся
-в отсортированном виде по возрастанию. TreeSet является наследником класса AbstractSet и реализует
-интерфейс NavigableSet, а следовательно, и интерфейс SortedSet. !!! НЕ ХРАНИТ NULL !!!
+**См. также:** [Collection](https://docs.oracle.com/javase/8/docs/api/java/util/Collection.html), [Set](https://docs.oracle.com/javase/8/docs/api/java/util/Set.html), [HashSet](https://docs.oracle.com/javase/8/docs/api/java/util/HashSet.html), [Comparable](https://docs.oracle.com/javase/8/docs/api/java/lang/Comparable.html), [Comparator](https://docs.oracle.com/javase/8/docs/api/java/util/Comparator.html), [TreeMap](https://docs.oracle.com/javase/8/docs/api/java/util/TreeMap.html), [Serialized Form](https://docs.oracle.com/javase/8/docs/api/serialized-form.html#java.util.TreeSet)
 
-В классе TreeSet определены следующие конструкторы:
--> TreeSet(): создает пустое дерево;
--> TreeSet(Collection<? extends E> col): создает дерево, в которое добавляет все элементы коллекции col;
--> TreeSet(SortedSet <E> set): создает дерево, в которое добавляет все элементы сортированного набора set;
--> TreeSet(Comparator<? super E> comparator): создает пустое дерево, где все добавляемые элементы
-впоследствии будут отсортированы компаратором;
+**Резюме:** Обобщенный класс `TreeSet<E>` представляет структуру данных в виде дерева, в котором все объекты хранятся
+в отсортированном виде по возрастанию. TreeSet является наследником класса AbstractSet и реализует интерфейс NavigableSet, 
+а следовательно, и интерфейс SortedSet. **!!! НЕ ХРАНИТ NULL !!!**
+
+**В классе TreeSet определены следующие конструкторы:**
+- `TreeSet()` - создает пустое дерево;
+- `TreeSet(Collection<? extends E> col)` - создает дерево, в которое добавляет все элементы коллекции col;
+- `TreeSet(SortedSet <E> set)` - создает дерево, в которое добавляет все элементы сортированного набора set;
+- `TreeSet(Comparator<? super E> comparator)` - создает пустое дерево, где все добавляемые элементы впоследствии будут отсортированы компаратором;
 
 TreeSet поддерживает все стандартные методы для вставки и удаления элементов.
 
-***********!!! NavigableSet !!!****************************************************************************
+---
+- [`Interface NavigableSet<E>`](https://docs.oracle.com/javase/8/docs/api/java/util/NavigableSet.html)
+
+---
+### Интерфейс NavigableSet
+
+**Параметры типа:** E- тип элементов, поддерживаемых этим набором
+
+**Все суперинтерфейсы:** [`Collection<E>`](https://docs.oracle.com/javase/8/docs/api/java/util/Collection.html), [`Iterable<E>`](https://docs.oracle.com/javase/8/docs/api/java/lang/Iterable.html), [`Set<E>`](https://docs.oracle.com/javase/8/docs/api/java/util/Set.html), [`SortedSet<E>`](https://docs.oracle.com/javase/8/docs/api/java/util/SortedSet.html)
+
+**Все известные реализующие классы:** [ConcurrentSkipListSet](https://docs.oracle.com/javase/8/docs/api/java/util/concurrent/ConcurrentSkipListSet.html), [TreeSet](https://docs.oracle.com/javase/8/docs/api/java/util/TreeSet.html)
+
+```java
+  public interface NavigableSet<E>
+    extends SortedSet<E>
+```
+
+Расширенный [SortedSet](https://docs.oracle.com/javase/8/docs/api/java/util/SortedSet.html) интерфейс содержит методы навигации, сообщающие о ближайших совпадениях для заданных целей поиска. 
+Методы lower, floor, ceiling, и higher возвращают элементы соответственно меньше, меньше или равно, больше или равно и больше заданного элемента, возвращая , null если такого элемента нет. 
+Доступ к множеству NavigableSet и обход его могут осуществляться как в восходящем, так и в нисходящем порядке. Метод descendingSet возвращает представление множества с инвертированными 
+значениями всех реляционных и направленных методов. Производительность операций и представлений в восходящем порядке, вероятно, будет выше, чем в нисходящем. Этот интерфейс дополнительно 
+определяет методы pollFirst и, pollLast которые возвращают и удаляют самый низкий и самый высокий элемент, если он существует, в противном случае возвращая null. Методы subSet, headSet, и 
+tailSet отличаются от одноименных SortedSet методов тем, что принимают дополнительные аргументы, описывающие, являются ли нижние и верхние границы включающими или исключающими. Подмножества 
+любого множества NavigableSet должны реализовывать этот NavigableSet интерфейс.
+
+Возвращаемые значения методов навигации могут быть неоднозначными в реализациях, допускающих вставку null элементов. Однако даже в этом случае результат можно уточнить, проверив contains(null). 
+Чтобы избежать подобных проблем, рекомендуется в реализациях этого интерфейса не допускать вставку null элементов. (**Обратите внимание, что отсортированные множества [Comparable](https://docs.oracle.com/javase/8/docs/api/java/lang/Comparable.html) элементов по своей природе не допускают null.**)
+
+Методы [subSet(E, E)](https://docs.oracle.com/javase/8/docs/api/java/util/NavigableSet.html#subSet-E-E-), [headSet(E)](https://docs.oracle.com/javase/8/docs/api/java/util/NavigableSet.html#headSet-E-), и [tailSet(E)](https://docs.oracle.com/javase/8/docs/api/java/util/NavigableSet.html#tailSet-E-) заданы таким образом, чтобы возвращать значение SortedSet, позволяющее совместимым реализациям SortedSet адаптироваться для реализации NavigableSet, однако расширениям и реализациям этого интерфейса рекомендуется переопределять эти методы, чтобы они возвращали значение NavigableSet.
+
+Этот интерфейс является частью [Java Collections Framework](https://docs.oracle.com/javase/8/docs/technotes/guides/collections/index.html).
+
 Интерфейс NavigableSet расширяет интерфейс SortedSet и позволяет извлекать элементы на основании их значений.
-NavigableSet определяет следующие методы:
 
--> E ceiling(E obj): ищет в наборе наименьший элемент e, который больше obj (e >=obj). Если такой элемент
-найден, то он возвращается в качестве результата. Иначе возвращается null.
-
--> E floor(E obj): ищет в наборе наибольший элемент e, который меньше элемента obj (e <=obj). Если такой
-элемент найден, то он возвращается в качестве результата. Иначе возвращается null.
-
--> E higher(E obj): ищет в наборе наименьший элемент e, который больше элемента obj (e >obj). Если такой
-элемент найден, то он возвращается в качестве результата. Иначе возвращается null.
-
--> E lower(E obj): ищет в наборе наибольший элемент e, который меньше элемента obj (e <obj). Если такой
-элемент найден, то он возвращается в качестве результата. Иначе возвращается null.
-
--> E pollFirst(): возвращает первый элемент и удаляет его из набора
-
--> E pollLast(): возвращает последний элемент и удаляет его из набора
-
--> NavigableSet<E> descendingSet(): возвращает объект NavigableSet, который содержит все элементы
-первичного набора NavigableSet в обратном порядке
-
--> NavigableSet<E> headSet(E upperBound, boolean incl): возвращает объект NavigableSet, который содержит
-все элементы первичного набора NavigableSet до upperBound. Параметр incl при значении true, позволяет
+**NavigableSet определяет следующие методы:**
+- `E ceiling(E obj)` - ищет в наборе наименьший элемент e, который больше obj (e >=obj). Если такой элемент найден, то он возвращается в качестве результата. Иначе возвращается null.
+- `E floor(E obj)` - ищет в наборе наибольший элемент e, который меньше элемента obj (e <=obj). Если такой элемент найден, то он возвращается в качестве результата. Иначе возвращается null.
+- `E higher(E obj)` - ищет в наборе наименьший элемент e, который больше элемента obj (e >obj). Если такой элемент найден, то он возвращается в качестве результата. Иначе возвращается null.
+- `E lower(E obj)` - ищет в наборе наибольший элемент e, который меньше элемента obj (e <obj). Если такой элемент найден, то он возвращается в качестве результата. Иначе возвращается null.
+- `E pollFirst()` - возвращает первый элемент и удаляет его из набора
+- `E pollLast()` - возвращает последний элемент и удаляет его из набора
+- `NavigableSet<E> descendingSet()` - возвращает объект NavigableSet, который содержит все элементы первичного набора NavigableSet в обратном порядке
+- `NavigableSet<E> headSet(E upperBound, boolean incl)` - возвращает объект NavigableSet, который содержит все элементы первичного набора NavigableSet до upperBound. Параметр incl при значении true, позволяет
 включить в выходной набор элемент upperBound
+- `NavigableSet<E> tailSet(E lowerBound, boolean incl)` - возвращает объект NavigableSet, который содержит все элементы первичного набора NavigableSet, начиная с lowerBound. Параметр incl при значении true, позволяет включить в выходной набор элемент lowerBound
+- `NavigableSet<E> subSet(E lowerBound, boolean lowerIncl, E upperBound, boolean highIncl)` - возвращает объект NavigableSet, который содержит все элементы первичного набора NavigableSet от lowerBound до upperBound.
 
--> NavigableSet<E> tailSet(E lowerBound, boolean incl): возвращает объект NavigableSet, который содержит
-все элементы первичного набора NavigableSet, начиная с lowerBound. Параметр incl при значении true, позволяет
-включить в выходной набор элемент lowerBound
+---
+- [`Interface SortedSet<E>`](https://docs.oracle.com/javase/8/docs/api/java/util/SortedSet.html)
 
--> NavigableSet<E> subSet(E lowerBound, boolean lowerIncl, E upperBound, boolean highIncl): возвращает
-объект NavigableSet, который содержит все элементы первичного набора NavigableSet от lowerBound до upperBound.
+---
+### Интерфейс SortedSet
 
-***********!!! SortedSet !!!****************************************************************************
 Интерфейс SortedSet предназначен для создания коллекций, который хранят элементы в отсортированном виде
 (сортировка по возрастанию). SortedSet расширяет интерфейс Set, поэтому такая коллекция опять же хранит
 только уникальные значения.
