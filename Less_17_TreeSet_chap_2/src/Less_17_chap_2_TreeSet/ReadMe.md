@@ -1,7 +1,6 @@
-- [`Class TreeSet<E>`](https://docs.oracle.com/javase/8/docs/api/java/util/TreeSet.html)
-
----
 ### Класс TreeSet
+
+- [`Class TreeSet<E>`](https://docs.oracle.com/javase/8/docs/api/java/util/TreeSet.html)
 
 **Пакет:** [java.util](https://docs.oracle.com/javase/8/docs/api/java/util/package-summary.html)
 
@@ -76,10 +75,9 @@ TreeSet поддерживает все стандартные методы дл
 - [TreeSet в Java](https://javarush.com/groups/posts/treeset-v-java)
 
 ---
-- [`Interface NavigableSet<E>`](https://docs.oracle.com/javase/8/docs/api/java/util/NavigableSet.html)
-
----
 ### Интерфейс NavigableSet
+
+- [`Interface NavigableSet<E>`](https://docs.oracle.com/javase/8/docs/api/java/util/NavigableSet.html)
 
 **Параметры типа:** E- тип элементов, поддерживаемых этим набором
 
