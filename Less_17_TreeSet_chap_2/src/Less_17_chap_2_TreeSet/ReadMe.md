@@ -129,10 +129,7 @@ tailSet отличаются от одноименных SortedSet методо�
 - [Интерфейс NavigableSet Java описание](https://java-blog.ru/collections/interfeys-navigableset-java)
 
 ---
-- [`Interface SortedSet<E>`](https://docs.oracle.com/javase/8/docs/api/java/util/SortedSet.html)
-
----
-### Интерфейс SortedSet
+### Интерфейс SortedSet - [`Interface SortedSet<E>`](https://docs.oracle.com/javase/8/docs/api/java/util/SortedSet.html)
 
 **Параметры типа:** E- тип элементов, поддерживаемых этим набором
 
@@ -199,18 +196,9 @@ high включительно:
 **См. также:** [Set](https://docs.oracle.com/javase/8/docs/api/java/util/Set.html), [TreeSet](https://docs.oracle.com/javase/8/docs/api/java/util/TreeSet.html), [SortedMap](https://docs.oracle.com/javase/8/docs/api/java/util/SortedMap.html), [Collection](https://docs.oracle.com/javase/8/docs/api/java/util/Collection.html), [Comparable](https://docs.oracle.com/javase/8/docs/api/java/lang/Comparable.html), [Comparator](https://docs.oracle.com/javase/8/docs/api/java/util/Comparator.html), [ClassCastException](https://docs.oracle.com/javase/8/docs/api/java/lang/ClassCastException.html)
 
 **Доп. материал:**
-- []()
-- []()
-- []()
-- []()
-- []()
-- []()
-- []()
-- []()
-- []()
-- []()
-- []()
-- []()
-- []()
-- []()
-
+- [SortedSet Interface in Java](https://www.geeksforgeeks.org/java/sortedset-java-examples/)
+- [Java SortedSet Tutorial with Examples](https://o7planning.org/13457/java-sortedset)
+- [Java SortedSet](https://jenkov.com/tutorials/java-collections/sortedset.html)
+- [The SortedSet Interface](https://www.cs.auckland.ac.nz/references/java/java1.5/tutorial/collections/interfaces/sorted-set.html)
+- [Java SortedSet Interface](https://www.programiz.com/java-programming/sortedset)
+- [Java - SortedSet Interface](https://www.tutorialspoint.com/java/java_sortedset_interface.htm)
