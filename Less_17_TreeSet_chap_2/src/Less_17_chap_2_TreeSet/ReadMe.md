@@ -64,6 +64,17 @@ TreeSet экземпляр выполняет все сравнения элем
 
 TreeSet поддерживает все стандартные методы для вставки и удаления элементов.
 
+**Доп. материал:**
+- [Java TreeSet](https://www.w3schools.com/java/java_treeset.asp)
+- [A Guide to TreeSet in Java](https://www.baeldung.com/java-tree-set)
+- [Java TreeSet Methods](https://www.w3schools.com/java/java_ref_treeset.asp)
+- [TreeSet in Java](https://www.geeksforgeeks.org/java/treeset-in-java-with-examples/)
+- [Java TreeSet: Sorted Set, Comparators and Navigation](https://howtodoinjava.com/java/collections/java-treeset-class/)
+- [Java TreeSet](https://www.programiz.com/java-programming/treeset)
+- [Sorting Smarts in Java: TreeSet and TreeMap](https://dev.to/arshisaxena26/sorting-smarts-in-java-treeset-and-treemap-241g)
+- [Деревья TreeSet и интерфейсы SortedSet и NavigableSet](https://metanit.com/java/tutorial/5.5.php)
+- [TreeSet в Java](https://javarush.com/groups/posts/treeset-v-java)
+
 ---
 - [`Interface NavigableSet<E>`](https://docs.oracle.com/javase/8/docs/api/java/util/NavigableSet.html)
 
@@ -110,6 +121,22 @@ tailSet отличаются от одноименных SortedSet методо�
 включить в выходной набор элемент upperBound
 - `NavigableSet<E> tailSet(E lowerBound, boolean incl)` - возвращает объект NavigableSet, который содержит все элементы первичного набора NavigableSet, начиная с lowerBound. Параметр incl при значении true, позволяет включить в выходной набор элемент lowerBound
 - `NavigableSet<E> subSet(E lowerBound, boolean lowerIncl, E upperBound, boolean highIncl)` - возвращает объект NavigableSet, который содержит все элементы первичного набора NavigableSet от lowerBound до upperBound.
+
+**Доп. материал:**
+- []()
+- []()
+- []()
+- []()
+- []()
+- []()
+- []()
+- []()
+- []()
+- []()
+- []()
+- []()
+- []()
+- []()
 
 ---
 - [`Interface SortedSet<E>`](https://docs.oracle.com/javase/8/docs/api/java/util/SortedSet.html)
@@ -169,30 +196,31 @@ high включительно:
 
 Этот интерфейс является частью [Java Collections Framework](https://docs.oracle.com/javase/8/docs/technotes/guides/collections/index.html).
 
+**Резюме:** Интерфейс SortedSet предназначен для создания коллекций, который хранят элементы в отсортированном виде (сортировка по возрастанию). SortedSet расширяет интерфейс Set, поэтому такая 
+коллекция опять же хранит только уникальные значения.
 
+**SortedSet предоставляет следующие методы:**
+- `E first()` - возвращает первый элемент набора;
+- `E last()` - возвращает последний элемент набора;
+- `SortedSet<E> headSet(E end)` - возвращает объект SortedSet, который содержит все элементы первичного набора до элемента end;
+- `SortedSet<E> subSet(E start, E end)` - возвращает объект SortedSet, который содержит все элементы первичного набора между элементами start и end;
+- `SortedSet<E> tailSet(E start)` - возвращает объект SortedSet, который содержит все элементы первичного набора, начиная с элемента start;
 
+**См. также:** [Set](https://docs.oracle.com/javase/8/docs/api/java/util/Set.html), [TreeSet](https://docs.oracle.com/javase/8/docs/api/java/util/TreeSet.html), [SortedMap](https://docs.oracle.com/javase/8/docs/api/java/util/SortedMap.html), [Collection](https://docs.oracle.com/javase/8/docs/api/java/util/Collection.html), [Comparable](https://docs.oracle.com/javase/8/docs/api/java/lang/Comparable.html), [Comparator](https://docs.oracle.com/javase/8/docs/api/java/util/Comparator.html), [ClassCastException](https://docs.oracle.com/javase/8/docs/api/java/lang/ClassCastException.html)
 
+**Доп. материал:**
+- []()
+- []()
+- []()
+- []()
+- []()
+- []()
+- []()
+- []()
+- []()
+- []()
+- []()
+- []()
+- []()
+- []()
 
-
-
-
-
-
-Интерфейс SortedSet предназначен для создания коллекций, который хранят элементы в отсортированном виде
-(сортировка по возрастанию). SortedSet расширяет интерфейс Set, поэтому такая коллекция опять же хранит
-только уникальные значения.
-
-SortedSet предоставляет следующие методы:
-
--> E first(): возвращает первый элемент набора;
-
--> E last(): возвращает последний элемент набора;
-
--> SortedSet<E> headSet(E end): возвращает объект SortedSet, который содержит все элементы первичного
-набора до элемента end;
-
--> SortedSet<E> subSet(E start, E end): возвращает объект SortedSet, который содержит все элементы
-первичного набора между элементами start и end;
-
--> SortedSet<E> tailSet(E start): возвращает объект SortedSet, который содержит все элементы первичного
-набора, начиная с элемента start;
