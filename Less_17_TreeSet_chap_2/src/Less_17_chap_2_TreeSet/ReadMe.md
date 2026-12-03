@@ -117,20 +117,16 @@ tailSet отличаются от одноименных SortedSet методо�
 - `NavigableSet<E> subSet(E lowerBound, boolean lowerIncl, E upperBound, boolean highIncl)` - возвращает объект NavigableSet, который содержит все элементы первичного набора NavigableSet от lowerBound до upperBound.
 
 **Доп. материал:**
-- []()
-- []()
-- []()
-- []()
-- []()
-- []()
-- []()
-- []()
-- []()
-- []()
-- []()
-- []()
-- []()
-- []()
+- [NavigableSet in Java](https://www.geeksforgeeks.org/java/navigableset-java-examples/)
+- [SortedSet, NavigableSet and TreeSet in Java](https://www.examclouds.com/java/java-core/java-sortedset-navigableset-treeset)
+- [Java NavigableSet Interface](https://www.programiz.com/java-programming/navigableset)
+- [Java NavigableSet Tutorial with Examples](https://o7planning.org/13449/java-navigableset)
+- [Java NavigableSet](https://jenkov.com/tutorials/java-collections/navigableset.html)
+- [Extending Collection with Set, SortedSet and NavigableSet](https://dev.java/learn/api/collections-and-streams/collections-framework/sets/)
+- [Интерфейсы SortedMap и NavigableMap. Класс TreeMap](https://metanit.com/java/tutorial/5.9.php)
+- [Mastering Java NavigableSet with TreeSet](https://medium.com/@pkgmalinda/mastering-java-navigableset-with-treeset-b84a21b8aa4b)
+- [NavigableSet in Java with Example](https://www.javastudypoint.com/2019/03/navigableset-in-java-with-example.html)
+- [Интерфейс NavigableSet Java описание](https://java-blog.ru/collections/interfeys-navigableset-java)
 
 ---
 - [`Interface SortedSet<E>`](https://docs.oracle.com/javase/8/docs/api/java/util/SortedSet.html)
