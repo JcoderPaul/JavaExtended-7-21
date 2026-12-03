@@ -1,3 +1,34 @@
+- [`Class TreeSet<E>`](https://docs.oracle.com/javase/8/docs/api/java/util/TreeSet.html)
+
+---
+### Класс TreeSet
+
+**Пакет:** [java.util](https://docs.oracle.com/javase/8/docs/api/java/util/package-summary.html)
+
+```
+java.lang.Object
+  java.util.AbstractCollection<E>
+    java.util.AbstractSet<E>
+      java.util.TreeSet<E>
+```
+
+**Параметры типа:** E- тип элементов, поддерживаемых этим набором
+
+**Все реализованные интерфейсы:** [Serializable](https://docs.oracle.com/javase/8/docs/api/java/io/Serializable.html), [Cloneable](https://docs.oracle.com/javase/8/docs/api/java/lang/Cloneable.html), [`Iterable<E>`](https://docs.oracle.com/javase/8/docs/api/java/lang/Iterable.html), [`Collection<E>`](https://docs.oracle.com/javase/8/docs/api/java/util/Collection.html), [`NavigableSet<E>`](https://docs.oracle.com/javase/8/docs/api/java/util/NavigableSet.html), [`Set<E>`](https://docs.oracle.com/javase/8/docs/api/java/util/Set.html), [`SortedSet<E>`](https://docs.oracle.com/javase/8/docs/api/java/util/SortedSet.html)
+
+```java
+public class TreeSet<E> 
+  extends AbstractSet <E>
+    implements NavigableSet <E>, Cloneable , Serializable
+```
+
+
+
+
+
+
+
+
 ***********!!! TreeSet !!!****************************************************************************
 Обобщенный класс TreeSet<E> представляет структуру данных в виде дерева, в котором все объекты хранятся
 в отсортированном виде по возрастанию. TreeSet является наследником класса AbstractSet и реализует
