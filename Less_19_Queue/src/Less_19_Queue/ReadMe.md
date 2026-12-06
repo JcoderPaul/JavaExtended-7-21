@@ -152,10 +152,12 @@ deque без фиксированного ограничения размера.
 
 <table>
     <tr>
-        <th>Заголовок 1</th>
-        <th>Заголовок 2</th>
+       <td></td>
+       <td align="CENTER" colspan="2">Первый элемент (Head)</td>
+       <td align="CENTER" colspan="2">Последний элемент (хвост)</td>
     </tr>
     <tr>
+        <th></th>
         <td>Ячейка 1.1</td>
         <td>Ячейка 2.1</td>
     </tr>
