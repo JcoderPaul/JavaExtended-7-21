@@ -140,16 +140,6 @@ deque без фиксированного ограничения размера.
 
 **Краткое описание методов Deque**
 
-|         | Первый элемент (Head)                   | Последний элемент (хвост)             |
-|---------|-----------------------------------------|---------------------------------------|
-|         | Вызывает исключение   | Особое значение |	Вызывает исключение | Особое значение |
-|---------|-----------------------|-----------------|---------------------|-----------------|
-|Вставить |	addFirst(e)           |	offerFirst(e)   |	addLast(e)          |	offerLast(e)    |
-|Удалить  |	removeFirst()         |	pollFirst()     |	removeLast()        |	pollLast()      |
-|Изучите  |	getFirst()            |	peekFirst()     |	getLast()           |	peekLast()      |
-
-Этот интерфейс расширяет существующий Queueинтерфейс. При использовании двусторонней очереди (deque) в качестве очереди применяется принцип FIFO (первым вошел — первым вышел). Элементы добавляются в конец двусторонней очереди и удаляются из начала. Методы, унаследованные от интерфейса, Queueв точности эквивалентны Dequeметодам, указанным в следующей таблице:
-
 <table>
   <tr>
        <td></td>
@@ -164,27 +154,32 @@ deque без фиксированного ограничения размера.
     <td align="CENTER"><em>Особое значение</em></td>
   </tr>
   <tr>
-    <td><b>Insert</b></td>
-    <td><a href="../../java/util/Deque.html#addFirst-E-"><code>addFirst(e)</code></a></td>
-    <td><a href="../../java/util/Deque.html#offerFirst-E-"><code>offerFirst(e)</code></a></td>
-    <td><a href="../../java/util/Deque.html#addLast-E-"><code>addLast(e)</code></a></td>
-    <td><a href="../../java/util/Deque.html#offerLast-E-"><code>offerLast(e)</code></a></td>
+    <td><b>Вставить</b></td>
+    <td><a href="https://docs.oracle.com/javase/8/docs/api/java/util/Deque.html#addFirst-E-"><code>addFirst(e)</code></a></td>
+    <td><a href="https://docs.oracle.com/javase/8/docs/api/java/util/Deque.html#offerFirst-E-"><code>offerFirst(e)</code></a></td>
+    <td><a href="https://docs.oracle.com/javase/8/docs/api/java/util/Deque.html#addLast-E-"><code>addLast(e)</code></a></td>
+    <td><a href="https://docs.oracle.com/javase/8/docs/api/java/util/Deque.html#offerLast-E-"><code>offerLast(e)</code></a></td>
   </tr>
   <tr>
-    <td><b>Remove</b></td>
-    <td><a href="../../java/util/Deque.html#removeFirst--"><code>removeFirst()</code></a></td>
-    <td><a href="../../java/util/Deque.html#pollFirst--"><code>pollFirst()</code></a></td>
-    <td><a href="../../java/util/Deque.html#removeLast--"><code>removeLast()</code></a></td>
-    <td><a href="../../java/util/Deque.html#pollLast--"><code>pollLast()</code></a></td>
+    <td><b>Удалить</b></td>
+    <td><a href="https://docs.oracle.com/javase/8/docs/api/java/util/Deque.html#removeFirst--"><code>removeFirst()</code></a></td>
+    <td><a href="https://docs.oracle.com/javase/8/docs/api/java/util/Deque.html#pollFirst--"><code>pollFirst()</code></a></td>
+    <td><a href="https://docs.oracle.com/javase/8/docs/api/java/util/Deque.html#removeLast--"><code>removeLast()</code></a></td>
+    <td><a href="https://docs.oracle.com/javase/8/docs/api/java/util/Deque.html#pollLast--"><code>pollLast()</code></a></td>
   </tr>
   <tr>
-    <td><b>Examine</b></td>
-    <td><a href="../../java/util/Deque.html#getFirst--"><code>getFirst()</code></a></td>
-    <td><a href="../../java/util/Deque.html#peekFirst--"><code>peekFirst()</code></a></td>
-    <td><a href="../../java/util/Deque.html#getLast--"><code>getLast()</code></a></td>
-    <td><a href="../../java/util/Deque.html#peekLast--"><code>peekLast()</code></a></td>
+    <td><b>Получить</b></td>
+    <td><a href="https://docs.oracle.com/javase/8/docs/api/java/util/Deque.html#getFirst--"><code>getFirst()</code></a></td>
+    <td><a href="https://docs.oracle.com/javase/8/docs/api/java/util/Deque.html#peekFirst--"><code>peekFirst()</code></a></td>
+    <td><a href="https://docs.oracle.com/javase/8/docs/api/java/util/Deque.html#getLast--"><code>getLast()</code></a></td>
+    <td><a href="https://docs.oracle.com/javase/8/docs/api/java/util/Deque.html#peekLast--"><code>peekLast()</code></a></td>
   </tr>
 </table>
+
+Этот интерфейс расширяет существующий Queue интерфейс. При использовании двусторонней очереди (deque) в качестве очереди применяется принцип FIFO (первым вошел — первым вышел). Элементы 
+добавляются в конец двусторонней очереди и удаляются из начала. Методы, унаследованные от интерфейса, Queueв точности эквивалентны Dequeметодам, указанным в следующей таблице:
+
+
 
 Интерфейс Deque расширяет вышеописанный интерфейс Queue и определяет поведение двунаправленной
 очереди, которая работает как обычная однонаправленная очередь, либо как стек, действующий
