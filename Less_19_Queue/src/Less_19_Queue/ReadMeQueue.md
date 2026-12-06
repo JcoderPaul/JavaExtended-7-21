@@ -67,60 +67,46 @@
 Методы [element()](https://docs.oracle.com/javase/8/docs/api/java/util/Queue.html#element--)and [peek()](https://docs.oracle.com/javase/8/docs/api/java/util/Queue.html#peek--) возвращают, но не удаляют 
 начало очереди.
 
-В Queueинтерфейсе не определены методы блокирующей очереди , которые распространены в параллельном программировании. Эти методы, ожидающие появления элементов или освобождения места, определены в BlockingQueueинтерфейсе, который расширяет данный интерфейс.
+В интерфейсе Queue не определены методы блокирующей очереди, которые распространены в многопоточном программировании. Эти методы, ожидающие появления элементов или освобождения места, определены в 
+[BlockingQueue](https://docs.oracle.com/javase/8/docs/api/java/util/concurrent/BlockingQueue.html) интерфейсе, который расширяет данный интерфейс.
 
-QueueВ реализациях обычно не допускается вставка nullэлементов, хотя некоторые реализации, такие как LinkedList, не запрещают вставку null. Даже в тех реализациях, которые это разрешают, nullне следует вставлять в Queue, поскольку nullтакже используется в качестве специального возвращаемого значения методом pollдля указания того, что очередь не содержит элементов.
+В реализациях Queue обычно не допускается вставка null элементов, хотя некоторые реализации, такие как [LinkedList](https://docs.oracle.com/javase/8/docs/api/java/util/LinkedList.html), не запрещают 
+вставку null. Даже в тех реализациях, которые это разрешают, null не следует вставлять в Queue, поскольку null также используется в качестве специального возвращаемого значения методом poll для 
+указания того, что очередь не содержит элементов.
 
-QueueВ реализациях обычно не определяются версии методов, основанные на элементах equals, а hashCodeвместо этого наследуются версии, основанные на идентичности, от класса Object, поскольку равенство на основе элементов не всегда корректно определено для очередей с одинаковыми элементами, но разными свойствами порядка.
+В реализациях Queue обычно не определяются версии методов, основанные на элементах equals, а hashCode вместо этого наследуются версии, основанные на идентичности, от класса Object, поскольку равенство 
+на основе элементов не всегда корректно определено для очередей с одинаковыми элементами, но разными свойствами порядка.
 
-Этот интерфейс является частью Java Collections Framework .
+Этот интерфейс является частью [Java Collections Framework](https://docs.oracle.com/javase/8/docs/technotes/guides/collections/index.html).
 
+Обобщенный интерфейс Queue<E> расширяет базовый интерфейс Collection и определяет поведение класса в качестве однонаправленной очереди.
 
+**Свою функциональность он раскрывает через следующие методы:**
+- `E element()` - возвращает, но не удаляет, элемент из начала очереди. Если очередь пуста, генерирует исключение NoSuchElementException;
+- `boolean offer(E obj)` - добавляет элемент obj в конец очереди. Если элемент удачно добавлен, возвращает true, иначе - false;
+- `E peek()` - возвращает без удаления элемент из начала очереди. Если очередь пуста, возвращает значение null;
+- `E poll()` - возвращает с удалением элемент из начала очереди. Если очередь пуста, возвращает значение null;
+- `E remove()` - возвращает с удалением элемент из начала очереди. Если очередь пуста, генерирует исключение NoSuchElementException;
 
+Таким образом, у всех классов, которые реализуют данный интерфейс, будет метод offer для добавления в очередь, метод poll для извлечения элемента из головы очереди, и методы peek и element, позволяющие 
+просто получить элемент из головы очереди.
 
+**См. также:**
+- [Queue Interface In Java](https://www.geeksforgeeks.org/java/queue-interface-java/)
+- [Queues in Java](https://codingnomads.com/java-301-queues-in-java)
+- [Java Queue Interface: Methods, Implementations and Examples](https://howtodoinjava.com/java/collections/java-queue-interface/)
+- [Java Queue: Methods, Implementations, and Examples](https://www.happycoders.eu/algorithms/java-queue/)
+- [Queue Interface in Java Collections](https://beginnersbook.com/2017/08/queue-interface-in-java-collections/)
+- [Java Queue](https://www.w3schools.com/java/java_queue.asp)
+- [Java Queue Interface](https://www.programiz.com/java-programming/queue)
+- [Java Collections Framework – The Queue Interface](https://www.javaguides.net/2018/08/collections-framework-queue-interface.html)
+- [Java Queue Interface](https://www.javacodegeeks.com/2019/05/java-queue-interface.html)
+- [Java - Queue Interface](https://www.tutorialspoint.com/java/java_util_queue.htm)
+- [Java Priority Queue: not a classical queue](https://codegym.cc/groups/posts/java-priority-queue)
+- [Java Queue Interface and implementations](https://codegym.cc/groups/posts/java-queue-interface-and-implementations)
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Обобщенный интерфейс Queue<E> расширяет базовый интерфейс Collection и определяет поведение
-класса в качестве однонаправленной очереди.
-
-Свою функциональность он раскрывает через следующие методы:
--> E element(): возвращает, но не удаляет, элемент из начала очереди.
-Если очередь пуста, генерирует исключение NoSuchElementException;
-
--> boolean offer(E obj): добавляет элемент obj в конец очереди.
-Если элемент удачно добавлен, возвращает true, иначе - false;
-
--> E peek(): возвращает без удаления элемент из начала очереди.
-Если очередь пуста, возвращает значение null;
-
--> E poll(): возвращает с удалением элемент из начала очереди.
-Если очередь пуста, возвращает значение null;
-
--> E remove(): возвращает с удалением элемент из начала очереди.
-Если очередь пуста, генерирует исключение NoSuchElementException;
-
-Таким образом, у всех классов, которые реализуют данный интерфейс, будет метод offer для
-добавления в очередь, метод poll для извлечения элемента из головы очереди, и методы
-peek и element, позволяющие просто получить элемент из головы очереди.
-
-*********************************** Интерфейс Deque **********************************
+---
+### Интерфейс Deque - []()
 Интерфейс Deque расширяет вышеописанный интерфейс Queue и определяет поведение двунаправленной
 очереди, которая работает как обычная однонаправленная очередь, либо как стек, действующий
 по принципу LIFO (последний вошел - первый вышел).
