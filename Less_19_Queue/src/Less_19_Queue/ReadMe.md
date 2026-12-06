@@ -48,9 +48,9 @@
 
 |          | Вызывает исключение |	Возвращает специальное значение |
 |----------|---------------------|----------------------------------|
-| Вставить | add(e)              | offer(e)                         |
-| Удалить  | remove()            | poll()                           |
-| Изучите  | element()           | peek()                           |
+| Вставить | [add(e)](https://docs.oracle.com/javase/8/docs/api/java/util/Queue.html#add-E-) | [offer(e)](https://docs.oracle.com/javase/8/docs/api/java/util/Queue.html#offer-E-) |
+| Удалить  | [remove()](https://docs.oracle.com/javase/8/docs/api/java/util/Queue.html#remove--) | [poll()](https://docs.oracle.com/javase/8/docs/api/java/util/Queue.html#poll--) |
+| Изучите  | [element()](https://docs.oracle.com/javase/8/docs/api/java/util/Queue.html#element--) | [peek()](https://docs.oracle.com/javase/8/docs/api/java/util/Queue.html#peek--) |
 
 Обычно, но не обязательно, элементы в очередях упорядочиваются по принципу FIFO (первым вошел — первым вышел). Исключениями являются приоритетные очереди, которые упорядочивают элементы в соответствии 
 с заданным компаратором или естественным порядком элементов, и очереди LIFO (или стеки), которые упорядочивают элементы по принципу LIFO (последним вошел — первым вышел). Независимо от используемого 
@@ -106,7 +106,8 @@
 - [Java Queue Interface and implementations](https://codegym.cc/groups/posts/java-queue-interface-and-implementations)
 
 ---
-### Интерфейс Deque - []()
+### Интерфейс Deque - [`Interface Deque<E>`](https://docs.oracle.com/javase/8/docs/api/java/util/Deque.html)
+
 Интерфейс Deque расширяет вышеописанный интерфейс Queue и определяет поведение двунаправленной
 очереди, которая работает как обычная однонаправленная очередь, либо как стек, действующий
 по принципу LIFO (последний вошел - первый вышел).
