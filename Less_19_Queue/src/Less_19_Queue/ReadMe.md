@@ -257,17 +257,90 @@ Deque также может использоваться в качестве с�
 - [Java Deque Interface](https://codegym.cc/groups/posts/java-deque)
 
 ---
-### Класс ArrayDeque - []()
+### Класс ArrayDeque - [`Class ArrayDeque<E>`](https://docs.oracle.com/javase/8/docs/api/java/util/ArrayDeque.html)
 
-Очереди в Java представлены рядом классов. Одни из низ - класс ArrayDeque<E>. Этот класс
-представляют обобщенную двунаправленную очередь, наследуя функционал от класса
-AbstractCollection и применяя интерфейс Deque.
+```
+java.lang.Object
+  java.util.AbstractCollection<E>
+    java.util.ArrayDeque<E>
+```
 
-В классе ArrayDeque определены следующие конструкторы:
+**Параметры типа:** E- тип элементов, хранящихся в этой коллекции
 
--> ArrayDeque(): создает пустую очередь;
+**Все реализованные интерфейсы:** 
+[`Serializable`](https://docs.oracle.com/javase/8/docs/api/java/io/Serializable.html), 
+[`Cloneable`](https://docs.oracle.com/javase/8/docs/api/java/lang/Cloneable.html), 
+[`Iterable<E>`](https://docs.oracle.com/javase/8/docs/api/java/lang/Iterable.html),
+[`Collection<E>`](https://docs.oracle.com/javase/8/docs/api/java/util/Collection.html), 
+[`Deque<E>`](https://docs.oracle.com/javase/8/docs/api/java/util/Deque.html), 
+[`Queue<E>`](https://docs.oracle.com/javase/8/docs/api/java/util/Queue.html)
 
--> ArrayDeque(Collection<? extends E> col): создает очередь, наполненную элементами из коллекции col;
+```java
+  public class ArrayDeque<E>
+    extends AbstractCollection<E>
+      implements Deque<E>, Cloneable, Serializable
+```
 
--> ArrayDeque(int capacity): создает очередь с начальной емкостью capacity.
-Если мы явно не указываем начальную емкость, то емкость по умолчанию будет равна 16;
+Реализация интерфейса в виде массива с изменяемым размером [Deque](https://docs.oracle.com/javase/8/docs/api/java/util/Deque.html). Двусторонние массивы не имеют ограничений по емкости; 
+они расширяются по мере необходимости для поддержки использования. Они не являются потокобезопасными; при отсутствии внешней синхронизации они не поддерживают одновременный доступ 
+нескольких потоков. Элементы, равные нулю, запрещены. Этот класс, вероятно, будет работать быстрее, чем [Stack](https://docs.oracle.com/javase/8/docs/api/java/util/Stack.html) при 
+использовании в качестве стека, и быстрее, чем [LinkedList](https://docs.oracle.com/javase/8/docs/api/java/util/LinkedList.html) при использовании в качестве очереди.
+
+Большинство ArrayDeque операций выполняются за амортизированное постоянное время. Исключения составляют операции 
+[remove](https://docs.oracle.com/javase/8/docs/api/java/util/ArrayDeque.html#remove-java.lang.Object-), 
+[removeFirstOccurrence](https://docs.oracle.com/javase/8/docs/api/java/util/ArrayDeque.html#removeFirstOccurrence-java.lang.Object-), 
+[removeLastOccurrence](https://docs.oracle.com/javase/8/docs/api/java/util/ArrayDeque.html#removeLastOccurrence-java.lang.Object-), 
+[contains](https://docs.oracle.com/javase/8/docs/api/java/util/ArrayDeque.html#contains-java.lang.Object-), 
+[iterator.remove()](https://docs.oracle.com/javase/8/docs/api/java/util/ArrayDeque.html#iterator--), 
+и операции с большими объемами данных, которые выполняются за линейное время.
+
+Итераторы, возвращаемые iterator методом этого класса, являются быстродействующими (fail-fast): если двусторонняя очередь изменяется в любое время после создания итератора, любым способом, 
+кроме как через собственный remove метод итератора, итератор, как правило, выбросит исключение [ConcurrentModificationException](https://docs.oracle.com/javase/8/docs/api/java/util/ConcurrentModificationException.html). Таким образом, при одновременном изменении итератор быстро и корректно завершает работу, а не 
+рискует столкнуться с произвольным, недетерминированным поведением в неопределенный момент в будущем.
+
+Следует отметить, что быстрое реагирование итератора на ошибки не может быть гарантировано, поскольку, как правило, невозможно дать какие-либо строгие гарантии при наличии несинхронизированных 
+одновременных изменений. Итераторы с быстрым реагированием на ошибки генерируют исключения [ConcurrentModificationException](https://docs.oracle.com/javase/8/docs/api/java/util/ConcurrentModificationException.html) по мере возможности. Поэтому было бы неправильно писать программу, корректность которой зависит от 
+этого исключения: быстрое реагирование итераторов на ошибки следует использовать только для обнаружения ошибок.
+
+Этот класс и его итератор реализуют все необязательные методы интерфейсов [Collection](https://docs.oracle.com/javase/8/docs/api/java/util/Collection.html) и [Iterator](https://docs.oracle.com/javase/8/docs/api/java/util/Iterator.html).
+
+Этот класс является частью [Java Collections Framework](https://docs.oracle.com/javase/8/docs/technotes/guides/collections/index.html).
+
+Очереди в Java представлены рядом классов. Одни из низ - класс `ArrayDeque<E>`. Этот класс представляют обобщенную двунаправленную очередь, наследуя функционал от класса AbstractCollection и 
+применяя интерфейс Deque.
+
+**В классе ArrayDeque определены следующие конструкторы:**
+- 'ArrayDeque()` - создает пустую очередь;
+- 'ArrayDeque(Collection<? extends E> col)` - создает очередь, наполненную элементами из коллекции col;
+- 'ArrayDeque(int capacity)` - создает очередь с начальной емкостью capacity. Если мы явно не указываем начальную емкость, то емкость по умолчанию будет равна 16.
+
+---
+**См. также:**
+- [Java ArrayDeque](https://www.programiz.com/java-programming/arraydeque)
+- [Java ArrayDeque: How It Works, Example, vs. LinkedList and Stack](https://www.happycoders.eu/algorithms/arraydeque-java/)
+- [Introduction to the Java ArrayDeque](https://www.baeldung.com/java-array-deque)
+- [Java ArrayDeque](https://www.w3schools.com/java/java_arraydeque.asp)
+- [Java ArrayDeque](https://www.javacodegeeks.com/2019/05/java-arraydeque.html)
+- [Java ArrayDeque Tutorial: Stack, Queue and Deque Examples](https://howtodoinjava.com/java/collections/java-arraydeque/)
+- [ArrayDeque in Java](https://www.geeksforgeeks.org/java/arraydeque-in-java/)
+- [How the ArrayDeque works in Java?](https://medium.com/@tsden/how-the-arraydeque-works-in-java-cccdcdcb072b)
+- [Java ArrayDeque Class](https://www.tutorialspoint.com/java/util/java_util_arraydeque.htm)
+- [ArrayDeque my own Implementation in Java](https://gist.github.com/samueltcsantos/3b96c30009d290d54d3a)
+- [Java Collection Framework – The ArrayDeque Class](https://javaconceptoftheday.com/java-collection-framework-arraydeque-class/)
+- [ArrayDeque in Java with Example](https://www.javastudypoint.com/2019/03/arraydeque-in-java.html)
+- [ArrayDeque: примеры (JAVA)](https://xtool.ru/java/arraydeque/)
+- [Класс ArrayDeque в Java](https://www.examclouds.com/ru/java/java-core-russian/class-arraydeque)
+- [Очереди и стеки. Классы ArrayDeque и PriorityQueue](https://metanit.com/java/tutorial/5.7.php)
+
+---
+**Авторы на Medium:**
+- [Alexander Obregon](https://medium.com/@AlexanderObregon)
+- [Aditya Harendra Mall](https://medium.com/@adityaharendramall)
+- [Pratik T](https://medium.com/@pratik.941)
+- [Alex Klimenko](https://medium.com/@alxkm)
+- [Oleksandr Klymenko GitHub](https://github.com/alxkm)
+- [Tsvetomir Denchev](https://medium.com/@tsden)
+
+---
+**Авторы на DEV.TO**
+- [Mohammed mhanna](https://dev.to/mohamad_mhana)
