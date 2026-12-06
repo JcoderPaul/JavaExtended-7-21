@@ -151,20 +151,39 @@ deque без фиксированного ограничения размера.
 Этот интерфейс расширяет существующий Queueинтерфейс. При использовании двусторонней очереди (deque) в качестве очереди применяется принцип FIFO (первым вошел — первым вышел). Элементы добавляются в конец двусторонней очереди и удаляются из начала. Методы, унаследованные от интерфейса, Queueв точности эквивалентны Dequeметодам, указанным в следующей таблице:
 
 <table>
-    <tr>
+  <tr>
        <td></td>
        <td align="CENTER" colspan="2">Первый элемент (Head)</td>
        <td align="CENTER" colspan="2">Последний элемент (хвост)</td>
-    </tr>
-    <tr>
-        <th></th>
-        <td>Ячейка 1.1</td>
-        <td>Ячейка 2.1</td>
-    </tr>
-    <tr>
-        <td>Ячейка 1.2</td>
-        <td>Ячейка 2.2</td>
-    </tr>
+  </tr>
+  <tr>
+    <td></td>
+    <td align="CENTER"><em>Вызывает исключение</em></td>
+    <td align="CENTER"><em>Особое значение</em></td>
+    <td align="CENTER"><em>Вызывает исключение</em></td>
+    <td align="CENTER"><em>Особое значение</em></td>
+  </tr>
+  <tr>
+    <td><b>Insert</b></td>
+    <td><a href="../../java/util/Deque.html#addFirst-E-"><code>addFirst(e)</code></a></td>
+    <td><a href="../../java/util/Deque.html#offerFirst-E-"><code>offerFirst(e)</code></a></td>
+    <td><a href="../../java/util/Deque.html#addLast-E-"><code>addLast(e)</code></a></td>
+    <td><a href="../../java/util/Deque.html#offerLast-E-"><code>offerLast(e)</code></a></td>
+  </tr>
+  <tr>
+    <td><b>Remove</b></td>
+    <td><a href="../../java/util/Deque.html#removeFirst--"><code>removeFirst()</code></a></td>
+    <td><a href="../../java/util/Deque.html#pollFirst--"><code>pollFirst()</code></a></td>
+    <td><a href="../../java/util/Deque.html#removeLast--"><code>removeLast()</code></a></td>
+    <td><a href="../../java/util/Deque.html#pollLast--"><code>pollLast()</code></a></td>
+  </tr>
+  <tr>
+    <td><b>Examine</b></td>
+    <td><a href="../../java/util/Deque.html#getFirst--"><code>getFirst()</code></a></td>
+    <td><a href="../../java/util/Deque.html#peekFirst--"><code>peekFirst()</code></a></td>
+    <td><a href="../../java/util/Deque.html#getLast--"><code>getLast()</code></a></td>
+    <td><a href="../../java/util/Deque.html#peekLast--"><code>peekLast()</code></a></td>
+  </tr>
 </table>
 
 Интерфейс Deque расширяет вышеописанный интерфейс Queue и определяет поведение двунаправленной
