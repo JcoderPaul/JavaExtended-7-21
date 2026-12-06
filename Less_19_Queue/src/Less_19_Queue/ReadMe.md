@@ -179,63 +179,86 @@ deque без фиксированного ограничения размера.
 Этот интерфейс расширяет существующий Queue интерфейс. При использовании двусторонней очереди (deque) в качестве очереди применяется принцип FIFO (первым вошел — первым вышел). Элементы 
 добавляются в конец двусторонней очереди и удаляются из начала. Методы, унаследованные от интерфейса, Queueв точности эквивалентны Dequeметодам, указанным в следующей таблице:
 
+**Сравнение методов очереди - Queue и Deque**
 
+| Метод Queue                                                                            | Эквивалентный метод Deque                                                                     |
+|----------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------|
+| [add(e)](https://docs.oracle.com/javase/8/docs/api/java/util/Queue.html#add-E-)        | [addLast(e)](https://docs.oracle.com/javase/8/docs/api/java/util/Deque.html#addLast-E-)       |
+| [offer(e)](https://docs.oracle.com/javase/8/docs/api/java/util/Queue.html#offer-E-)    | [offerLast(e)](https://docs.oracle.com/javase/8/docs/api/java/util/Deque.html#offerLast-E-)   |
+| [remove()](https://docs.oracle.com/javase/8/docs/api/java/util/Queue.html#remove--)    | [removeFirst()](https://docs.oracle.com/javase/8/docs/api/java/util/Deque.html#removeFirst--) |
+| [poll()](https://docs.oracle.com/javase/8/docs/api/java/util/Queue.html#poll--)        | [pollFirst()](https://docs.oracle.com/javase/8/docs/api/java/util/Deque.html#pollFirst--)     |
+| [element()](https://docs.oracle.com/javase/8/docs/api/java/util/Queue.html#element--)  | [getFirst()](https://docs.oracle.com/javase/8/docs/api/java/util/Deque.html#getFirst--)       |
+| [peek()](https://docs.oracle.com/javase/8/docs/api/java/util/Queue.html#peek--)        | [peekFirst()](https://docs.oracle.com/javase/8/docs/api/java/util/Deque.html#peek--)          |
 
-Интерфейс Deque расширяет вышеописанный интерфейс Queue и определяет поведение двунаправленной
-очереди, которая работает как обычная однонаправленная очередь, либо как стек, действующий
+Deque также может использоваться в качестве стека LIFO (последний вошел — первый вышел). Этот интерфейс следует использовать предпочтительнее устаревшего Stack класса. При использовании Deque 
+в качестве стека элементы добавляются и удаляются с начала Deque. Методы стека в точности эквивалентны методам Deque, указанным в таблице ниже:
+
+**Сравнение методов Stack и Deque**
+
+| Метод стека                                                                       | Эквивалентный Dequeметод                                                                      |
+|-----------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------|
+| [push(e)](https://docs.oracle.com/javase/8/docs/api/java/util/Deque.html#push-E-)	| [addFirst(e)](https://docs.oracle.com/javase/8/docs/api/java/util/Deque.html#addFirst-E-)     |
+| [pop()](https://docs.oracle.com/javase/8/docs/api/java/util/Deque.html#pop--)   	| [removeFirst()](https://docs.oracle.com/javase/8/docs/api/java/util/Deque.html#removeFirst--) |
+| [peek()](https://docs.oracle.com/javase/8/docs/api/java/util/Deque.html#peek--) 	| [peekFirst()](https://docs.oracle.com/javase/8/docs/api/java/util/Deque.html#peekFirst--)     |
+
+Следует отметить, что этот peek метод одинаково хорошо работает как при использовании двусторонней очереди (deque), так и при использовании стека; в любом случае элементы извлекаются из начала 
+двусторонней очереди.
+
+Этот интерфейс предоставляет два метода удаления внутренних элементов: [removeFirstOccurrence](https://docs.oracle.com/javase/8/docs/api/java/util/Deque.html#removeFirstOccurrence-java.lang.Object-) и [removeLastOccurrence](https://docs.oracle.com/javase/8/docs/api/java/util/Deque.html#removeLastOccurrence-java.lang.Object-).
+
+В отличие от [List](https://docs.oracle.com/javase/8/docs/api/java/util/List.html) интерфейса, этот интерфейс не поддерживает индексированный доступ к элементам.
+
+Хотя Deque реализация не обязана строго запрещать вставку нулевых элементов, настоятельно рекомендуется это делать. Пользователям любых Deque реализаций, допускающих нулевые элементы, настоятельно 
+рекомендуется не использовать возможность вставки нулевых элементов. Это связано с тем, что null в различных методах это значение возвращается в качестве специального параметра, указывающего на то, 
+что двусторонняя очередь пуста.
+
+В Deque реализациях обычно не определяются версии методов, основанные на элементах equals, hashCode а вместо этого наследуются версии, основанные на идентичности, от класса Object.
+
+Этот интерфейс является частью [Java Collections Framework](https://docs.oracle.com/javase/8/docs/technotes/guides/collections/index.html).
+
+Интерфейс Deque расширяет вышеописанный интерфейс Queue и определяет поведение двунаправленной очереди, которая работает как обычная однонаправленная очередь, либо как стек, действующий
 по принципу LIFO (последний вошел - первый вышел).
 
-Интерфейс Deque определяет следующие методы:
--> void addFirst(E obj): добавляет элемент в начало очереди;
+**Интерфейс Deque определяет следующие методы:**
+- `void addFirst(E obj)` - добавляет элемент в начало очереди;
+- `void addLast(E obj)` - добавляет элемент obj в конец очереди;
+- `E getFirst()` - возвращает без удаления элемент из головы очереди. Если очередь пуста, генерирует исключение NoSuchElementException;
+- `E getLast()` - возвращает без удаления последний элемент очереди. Если очередь пуста, генерирует исключение NoSuchElementException;
+- `boolean offerFirst(E obj)` - добавляет элемент obj в самое начало очереди. Если элемент удачно добавлен, возвращает true, иначе - false;
+- `boolean offerLast(E obj)` - добавляет элемент obj в конец очереди. Если элемент удачно добавлен, возвращает true, иначе - false;
+- `E peekFirst()` - возвращает без удаления элемент из начала очереди. Если очередь пуста, возвращает значение null;
+- `E peekLast()` - возвращает без удаления последний элемент очереди. Если очередь пуста, возвращает значение null;
+- `E pollFirst()` - возвращает с удалением элемент из начала очереди. Если очередь пуста, возвращает значение null;
+- `E pollLast()` - возвращает с удалением последний элемент очереди. Если очередь пуста, возвращает значение null;
+- `E pop()` - возвращает с удалением элемент из начала очереди. Если очередь пуста, генерирует исключение NoSuchElementException;
+- `void push(E element)` - добавляет элемент в самое начало очереди;
+- `E removeFirst()` - возвращает с удалением элемент из начала очереди. Если очередь пуста, генерирует исключение NoSuchElementException;
+- `E removeLast()` - возвращает с удалением элемент из конца очереди. Если очередь пуста, генерирует исключение NoSuchElementException;
+- `boolean removeFirstOccurrence(Object obj)` - удаляет первый встреченный элемент obj из очереди. Если удаление произшло, то возвращает true, иначе возвращает false;
+- `boolean removeLastOccurrence(Object obj)` - удаляет последний встреченный элемент obj из очереди. Если удаление произшло, то возвращает true, иначе возвращает false;
 
--> void addLast(E obj): добавляет элемент obj в конец очереди;
+Таким образом, наличие методов pop и push позволяет классам, реализующим этот интерфейс, действовать в качестве стека. В тоже время, имеющийся функционал также позволяет создавать двунаправленные 
+очереди, что делает классы, применяющие данный интерфейс, довольно гибкими.
 
--> E getFirst(): возвращает без удаления элемент из головы очереди.
-Если очередь пуста, генерирует исключение NoSuchElementException;
+**См. также:**
+- [Java Deque: Methods, Implementations, and Examples](https://www.happycoders.eu/algorithms/java-deque/)
+- [Deque Interface in Java](https://www.geeksforgeeks.org/java/deque-interface-java-example/)
+- [Java Deque Interface](https://www.programiz.com/java-programming/deque)
+- [Java Collections Framework – The Deque Interface](https://www.javaguides.net/2018/08/collections-framework-the-deque-interface.html)
+- [Java LinkedList – List and Deque: Methods, Example, ArrayDeque](https://www.happycoders.eu/algorithms/linkedlist-java/)
+- [Java - Deque Interface](https://www.tutorialspoint.com/java/java_util_deque.htm)
+- [Double-Ended Queue](https://codefinity.com/courses/v2/190d2568-3d25-44d0-832f-da03468004c9/07924ec1-d7a5-4da2-a2c2-1018e3ee6f42/bf622970-30cb-4d09-9a1f-a0e0bc5ac12e)
+- [Java Deque Interface](https://www.tpointtech.com/java-deque)
+- [Deque Interface in Java Collections](https://beginnersbook.com/2017/08/java-collections-deque-interface/)
+- [Java Deque](https://jenkov.com/tutorials/java-collections/deque.html)
+- [Интерфейсы Queue и Deque в Java](https://www.examclouds.com/ru/java/java-core-russian/interface-queue)
+- [DeQue in Java with Example](https://www.javastudypoint.com/2019/03/deque-in-java-with-example.html)
+- [Использование очередей (Queue/Deque) для решения алгоритмических задач на Java](https://habr.com/ru/articles/833444/)
+- [Java Deque Interface](https://codegym.cc/groups/posts/java-deque)
 
--> E getLast(): возвращает без удаления последний элемент очереди.
-Если очередь пуста, генерирует исключение NoSuchElementException;
+---
+### Класс ArrayDeque - []()
 
--> boolean offerFirst(E obj): добавляет элемент obj в самое начало очереди.
-Если элемент удачно добавлен, возвращает true, иначе - false;
-
--> boolean offerLast(E obj): добавляет элемент obj в конец очереди.
-Если элемент удачно добавлен, возвращает true, иначе - false;
-
--> E peekFirst(): возвращает без удаления элемент из начала очереди.
-Если очередь пуста, возвращает значение null;
-
--> E peekLast(): возвращает без удаления последний элемент очереди.
-Если очередь пуста, возвращает значение null;
-
--> E pollFirst(): возвращает с удалением элемент из начала очереди.
-Если очередь пуста, возвращает значение null;
-
--> E pollLast(): возвращает с удалением последний элемент очереди.
-Если очередь пуста, возвращает значение null;
-
--> E pop(): возвращает с удалением элемент из начала очереди.
-Если очередь пуста, генерирует исключение NoSuchElementException;
-
--> void push(E element): добавляет элемент в самое начало очереди;
-
--> E removeFirst(): возвращает с удалением элемент из начала очереди.
-Если очередь пуста, генерирует исключение NoSuchElementException;
-
--> E removeLast(): возвращает с удалением элемент из конца очереди.
-Если очередь пуста, генерирует исключение NoSuchElementException;
-
--> boolean removeFirstOccurrence(Object obj): удаляет первый встреченный элемент obj из очереди.
-Если удаление произшло, то возвращает true, иначе возвращает false;
-
--> boolean removeLastOccurrence(Object obj): удаляет последний встреченный элемент obj из очереди.
-Если удаление произшло, то возвращает true, иначе возвращает false;
-
-Таким образом, наличие методов pop и push позволяет классам, реализующим этот элемент,
-действовать в качестве стека. В тоже время, имеющийся функционал также позволяет создавать
-двунаправленные очереди, что делает классы, применяющие данный интерфейс, довольно гибкими.
-
-*********************************** Класс ArrayDeque **********************************
 Очереди в Java представлены рядом классов. Одни из низ - класс ArrayDeque<E>. Этот класс
 представляют обобщенную двунаправленную очередь, наследуя функционал от класса
 AbstractCollection и применяя интерфейс Deque.
