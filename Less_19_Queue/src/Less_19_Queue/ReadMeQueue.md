@@ -1,14 +1,81 @@
-Очереди и класс ArrayDeque.
+### Очереди.
 
-Очереди представляют структуру данных, работающую по принципу FIFO (first in - first out).
-То есть чем раньше был добавлен элемент в коллекцию, тем раньше он из нее удаляется.
-Это стандартная модель однонаправленной очереди. Однако бывают и двунаправленные - то есть такие,
-в которых мы можем добавить элемент не только в начала, но и в конец. И соответственно
-удалить элемент не только из конца, но и из начала.
+Очереди представляют структуру данных, работающую по принципу FIFO (first in - first out). То есть чем раньше был добавлен элемент в коллекцию, тем раньше он из нее удаляется.
+Это стандартная модель однонаправленной очереди. Однако бывают и двунаправленные - то есть такие, в которых мы можем добавить элемент не только в начала, но и в конец. 
+И соответственно удалить элемент не только из конца, но и из начала.
 
 Особенностью классов очередей является то, что они реализуют специальные интерфейсы Queue или Deque.
 
-*********************************** Интерфейс Queue **********************************
+---
+### Интерфейс Queue - [`Interface Queue<E>`](https://docs.oracle.com/javase/8/docs/api/java/util/Queue.html)
+
+**Параметры типа:** E- тип элементов, хранящихся в этой коллекции
+
+**Все суперинтерфейсы:** [`Collection<E>`](https://docs.oracle.com/javase/8/docs/api/java/util/Collection.html), [`Iterable<E>`](https://docs.oracle.com/javase/8/docs/api/java/lang/Iterable.html)
+
+**Все известные подинтерфейсы:** 
+[`BlockingDeque<E>`](https://docs.oracle.com/javase/8/docs/api/java/util/concurrent/BlockingDeque.html), 
+[`BlockingQueue<E>`](https://docs.oracle.com/javase/8/docs/api/java/util/concurrent/BlockingQueue.html), 
+[`Deque<E>`](https://docs.oracle.com/javase/8/docs/api/java/util/Deque.html), 
+[`TransferQueue<E>`](https://docs.oracle.com/javase/8/docs/api/java/util/concurrent/TransferQueue.html)
+
+**Все известные реализующие классы:** 
+[AbstractQueue](https://docs.oracle.com/javase/8/docs/api/java/util/AbstractQueue.html), 
+[ArrayBlockingQueue](https://docs.oracle.com/javase/8/docs/api/java/util/concurrent/ArrayBlockingQueue.html), 
+[ArrayDeque](https://docs.oracle.com/javase/8/docs/api/java/util/ArrayDeque.html), 
+[ConcurrentLinkedDeque](https://docs.oracle.com/javase/8/docs/api/java/util/concurrent/ConcurrentLinkedDeque.html), 
+[ConcurrentLinkedQueue](https://docs.oracle.com/javase/8/docs/api/java/util/concurrent/ConcurrentLinkedQueue.html), 
+[DelayQueue](https://docs.oracle.com/javase/8/docs/api/java/util/concurrent/DelayQueue.html), 
+[LinkedBlockingDeque](https://docs.oracle.com/javase/8/docs/api/java/util/concurrent/LinkedBlockingDeque.html), 
+[LinkedBlockingQueue](https://docs.oracle.com/javase/8/docs/api/java/util/concurrent/LinkedBlockingQueue.html), 
+[LinkedList](https://docs.oracle.com/javase/8/docs/api/java/util/LinkedList.html), 
+[LinkedTransferQueue](https://docs.oracle.com/javase/8/docs/api/java/util/concurrent/LinkedTransferQueue.html), 
+[PriorityBlockingQueue](https://docs.oracle.com/javase/8/docs/api/java/util/concurrent/PriorityBlockingQueue.html), 
+[PriorityQueue](https://docs.oracle.com/javase/8/docs/api/java/util/PriorityQueue.html), 
+[SynchronousQueue](https://docs.oracle.com/javase/8/docs/api/java/util/concurrent/SynchronousQueue.html),
+
+```java
+  public interface Queue<E>
+    extends Collection<E>
+```
+
+Очереди — это коллекции, предназначенные для хранения элементов перед обработкой. Помимо основных операций [Collection](https://docs.oracle.com/javase/8/docs/api/java/util/Collection.html), 
+очереди предоставляют дополнительные операции вставки, извлечения и проверки. Каждый из этих методов существует в двух формах: одна генерирует исключение в случае сбоя операции, другая возвращает 
+специальное значение (либо null, либо false, в зависимости от операции). Последняя форма операции вставки разработана специально для использования в Queue реализациях с ограниченной емкостью; 
+в большинстве реализаций операции вставки не могут завершиться с ошибкой.
+
+**Краткое описание методов организации очередей:**
+
+|          | Вызывает исключение |	Возвращает специальное значение |
+|----------|---------------------|----------------------------------|
+| Вставить | add(e)              | offer(e)                         |
+| Удалить  | remove()            | poll()                           |
+| Изучите  | element()           | peek()                           |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Обобщенный интерфейс Queue<E> расширяет базовый интерфейс Collection и определяет поведение
 класса в качестве однонаправленной очереди.
 
