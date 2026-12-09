@@ -5,3 +5,6 @@
 [Less_21_Deque_Step3](./Less_21_Deque_Step3.java) - примеры работы методов класса ArrayDeque ([removeFirst](https://docs.oracle.com/javase/8/docs/api/java/util/Deque.html#removeFirst--) - [removeLast](https://docs.oracle.com/javase/8/docs/api/java/util/Deque.html#removeLast--) - [pollFirst](https://docs.oracle.com/javase/8/docs/api/java/util/Deque.html#pollFirst--) - [pollLast](https://docs.oracle.com/javase/8/docs/api/java/util/Deque.html#pollLast--))
 
 [Less_21_Deque_Step4](./Less_21_Deque_Step4.java) - примеры работы методов класса ArrayDeque ([getFirst](https://docs.oracle.com/javase/8/docs/api/java/util/Deque.html#getFirst--) - [getLast](https://docs.oracle.com/javase/8/docs/api/java/util/Deque.html#getLast--) - [peekFirst](https://docs.oracle.com/javase/8/docs/api/java/util/Deque.html#peekFirst--) - [peekLast](https://docs.oracle.com/javase/8/docs/api/java/util/Deque.html#peekLast--))
+
+---
+**См. док. по Deque:** [Интерфейс Deque и реализующие классы](./DequeAndArrayDequeDoc.md)
