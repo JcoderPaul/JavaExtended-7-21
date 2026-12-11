@@ -175,6 +175,7 @@ ArrayList имеет следующие конструкторы:
 
 Большая часть этих методов рассмотрены в уроках [Less_7_ListMethods_Chap_2](../../../Less_7_InterfaceList_chapter_2) и [Less_7_ListMethods_Chap_1](../../../Less_7_InterfaceList_chapter_1)
 
+---
 **Доп. материалы:**
 - [List Interface in Java](https://www.geeksforgeeks.org/java/list-interface-java-examples/)
 - [Java List](https://www.w3schools.com/java/java_list.asp)
