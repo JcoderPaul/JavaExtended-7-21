@@ -1,4 +1,4 @@
-Разъяснения к [Less_7_Chapter_2_List_Step1_asList](./Less_7_Chapter_2_List_Step1_asList.java).
+#### Пояснения к [Less_7_Chapter_2_List_Step1_asList](./Less_7_Chapter_2_List_Step1_asList.java).
 
 Метод формирует список на основе массива. Массив при этом используется для внутреннего представления списка.
 Таким образом сохраняется связь между списком и исходным массивом.
