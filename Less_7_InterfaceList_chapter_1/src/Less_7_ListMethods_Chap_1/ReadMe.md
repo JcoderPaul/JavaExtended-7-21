@@ -175,7 +175,7 @@ ArrayList имеет следующие конструкторы:
 - `void sort(Comparator<? super E> comp)` - сортирует список с помощью компаратора comp;
 - `List<E> subList(int start, int end)` - получает набор элементов, которые находятся в списке между индексами start и end;
 
-Большая часть этих методов рассмотрены в уроках [../../../Less_7_InterfaceList_chapter_2) и [Less_7_ListMethods_Chap_1](../../../Less_7_InterfaceList_chapter_1)
+Большая часть этих методов рассмотрены в уроках [Less_7_ListMethods_Chap_1](../../../Less_7_InterfaceList_chapter_1) и [Less_7_ListMethods_Chap_2](../../../Less_7_InterfaceList_chapter_2)
 
 ---
 **Доп. материалы:**
