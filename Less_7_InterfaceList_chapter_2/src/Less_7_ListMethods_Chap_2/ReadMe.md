@@ -76,6 +76,7 @@ ArrayList имеет следующие конструкторы:
 памяти - создание нового массива и копирование в него элементов из старого массива. Изначальное задание емкости ArrayList позволяет снизить подобные перераспределения 
 памяти, тем самым повышая производительность.
 
+---
 **См. также:**
 [Collection](https://docs.oracle.com/javase/8/docs/api/java/util/Collection.html), 
 [List](https://docs.oracle.com/javase/8/docs/api/java/util/List.html), 
@@ -83,6 +84,7 @@ ArrayList имеет следующие конструкторы:
 [Vector](https://docs.oracle.com/javase/8/docs/api/java/util/Vector.html), 
 [Serialized Form](https://docs.oracle.com/javase/8/docs/api/serialized-form.html#java.util.ArrayList)
 
+---
 **Доп. материал:**
 - [`Class ArrayList<E>`](https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/ArrayList.html)
 - [Java ArrayList](https://www.w3schools.com/java/java_arraylist.asp)
