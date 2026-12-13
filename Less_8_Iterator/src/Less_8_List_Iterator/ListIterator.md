@@ -1,4 +1,22 @@
-Напоминалка по ListIterator
+- [`Interface ListIterator<E>`](https://docs.oracle.com/javase/8/docs/api/java/util/ListIterator.html)
+
+---
+### Интерфейс ListIterator
+
+**Все суперинтерфейсы:** [`Iterator<E>`](https://docs.oracle.com/javase/8/docs/api/java/util/Iterator.html)
+
+```java
+ public interface ListIterator<E>
+  extends Iterator<E>
+```
+Итератор для списков, позволяющий программисту обходить список в любом направлении, изменять список во время итерации и получать текущую позицию итератора в списке. 
+Итератор ListIterator не имеет текущего элемента; его позиция курсора всегда находится между элементом, который был бы возвращен вызовом функции, previous() и элементом, 
+который был бы возвращен вызовом функции next(). Итератор для списка длиной `n` имеет `n+1` возможные позиции курсора, как показано символами "^" ( ^) ниже:
+
+```
+                      Element(0)   Element(1)   Element(2)   ... Element(n-1)
+ cursor positions:  ^            ^            ^            ^                  ^
+```
 
 Интерфейс ListIterator расширяет интерфейс Iterator и определяет ряд дополнительных методов:
 
