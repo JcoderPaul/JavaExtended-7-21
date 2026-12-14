@@ -51,7 +51,10 @@
 
 Этот класс является частью [Java Collections Framework](https://docs.oracle.com/javase/8/docs/technotes/guides/collections/index.html).
 
-**Повторим крако:** LinkedList (связанный список) - это один из самых специальных классов в Java Collection Framework.
+---
+**Повторим крако:** 
+
+LinkedList (связанный список) - это один из самых специальных классов в Java Collection Framework.
 
 Ниже приведены его характеристики:
 - LinkedList можно использовать как List (список), Deque (Double ended Queue) (двусторонняя очередь) или stack (стек);
