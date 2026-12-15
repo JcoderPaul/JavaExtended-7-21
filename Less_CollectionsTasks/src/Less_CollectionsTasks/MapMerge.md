@@ -77,6 +77,20 @@ default V merge(K key,
 - [`NullPointerException`](https://docs.oracle.com/javase/8/docs/api/java/lang/NullPointerException.html) - если указанный ключ имеет значение null и текущий Map не поддерживает нулевые ключи или значение или remappingFunction равно null.
 
 ---
-**Более подробно см. - [docs.oracle.com](https://docs.oracle.com/javase/8/docs/api/java/util/Map.html)**
+**Более подробно см. - [`Interface Map<K,V>`](https://docs.oracle.com/javase/8/docs/api/java/util/Map.html)**
 
 ---
+**Доп. материалы:**
+- [Merging Two Maps with Java **(from baeldung.com)**](https://www.baeldung.com/java-merge-maps)
+- [Java’s Map.merge() Method Explained](https://medium.com/@AlexanderObregon/javas-map-merge-method-explained-a2f0b5de9c8a)
+- [Java HashMap merge() Method **(from w3schools.com/)**](https://www.w3schools.com/java/ref_hashmap_merge.asp)
+- [Map.merge() - One method to rule them all](https://nurkiewicz.com/2019/03/mapmerge-one-method-to-rule-them-all.html)
+- [Java HashMap merge() Method **(from geeksforgeeks.org)**](https://www.geeksforgeeks.org/java/hashmap-mergekey-value-bifunction-method-in-java-with-examples/)
+- [Java HashMap merge() Method **(from javaguides.net)**](https://www.javaguides.net/2024/06/java-hashmap-merge-method.html)
+- [Java HashMap merge() Method **(from tutorialspoint.com)**](https://www.tutorialspoint.com/java/util/hashmap_merge.htm)
+- [Merge Two Maps in Java: putAll(), merge() and Streams **(from howtodoinjava.com)**](https://howtodoinjava.com/java/collections/hashmap/merge-two-hashmaps/)
+- [Mastering Java Collections: Exploring merge Method in Maps](https://levelup.gitconnected.com/mastering-java-collections-exploring-merge-method-in-maps-28e9556950ee)
+- [Java Map merge() With Examples](https://www.netjstech.com/2022/10/java-map-merge-with-examples.html)
+- [Java 8 Merge Two Maps With Same Keys](https://javaconceptoftheday.com/java-8-merge-two-maps-with-same-keys/)
+- [Java Utililty Methods Map Merge](https://java2s.com/example/java-utility-method/map-merge-index-0.html)
+- [Java Map merge() Method **(from youtube.com)**](https://www.youtube.com/watch?v=1S02tI4nkgY)
