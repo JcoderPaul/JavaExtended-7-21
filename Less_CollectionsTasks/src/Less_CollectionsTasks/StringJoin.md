@@ -1,4 +1,5 @@
-[Class String](https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html)
+- [Class String](https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/String.html)
+- [Class StringJoiner](https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/StringJoiner.html)
 
 ---
 ### Метод `*.join()` класса String
@@ -74,54 +75,46 @@ A String представляет собой строку в формате UTF-
 [Charset](https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/nio/charset/Charset.html), 
 [Serialized Form](https://docs.oracle.com/en/java/javase/11/docs/api/serialized-form.html#java.lang.String)
 
+---
+#### Реализация 1 - public static String join(CharSequence delimiter, CharSequence... elements)
 
-
-
-
-
-*** Реализация 1 - public static String join(CharSequence delimiter,
-                                           CharSequence... elements)
-
-Метод возвращает новую строку, состоящую из копий
-элементов CharSequence, объединенных с копией указанного
-разделителя delimiter.
+Метод возвращает новую строку, состоящую из копий элементов CharSequence, объединенных с копией указанного разделителя delimiter.
 
 Например:
----------------------------------------------------------
-String message = String.join("-", "Java", "is", "cool");
-     // На экране: "Java-is-cool"
----------------------------------------------------------
 
-!!! Внимание !!! Если элемент имеет значение null, добавляется «null».
+```java
+  String message = String.join("-", "Java", "is", "cool"); // На экране: "Java-is-cool"
+```
 
-Параметры:
-delimiter - разделитель, который разделяет каждый элемент
-elements - элементы, которые нужно соединить вместе.
+**!!! Внимание !!! Если элемент имеет значение null, добавляется «null».**
 
-Метод возвращает:
-Новую строку, состоящую из элементов, разделенных разделителем.
-Возможные исключения:
-NullPointerException - если разделитель или элементы имеют значение null
-Метод актуален в версии языка Java: 1.8
+**Параметры:**
+- delimiter - разделитель, который разделяет каждый элемент;
+- elements - элементы, которые нужно соединить вместе.
 
-*** Реализация 2 - public static String join(CharSequence delimiter,
-                          Iterable<? extends CharSequence> elements)
+**Метод возвращает:** Новую строку, состоящую из элементов, разделенных разделителем.
 
-Метод возвращает новую строку, состоящую из копий элементов CharSequence,
-объединенных копией указанного разделителя - delimiter.
+**Возможные исключения:** NullPointerException - если разделитель или элементы имеют значение null.
+
+#### Реализация 2 - public static String join(CharSequence delimiter, Iterable<? extends CharSequence> elements)
+
+Метод возвращает новую строку, состоящую из копий элементов CharSequence, объединенных копией указанного разделителя - delimiter.
+
 Например:
----------------------------------------------------------
+
+```java
      List<String> strings = new LinkedList<>();
 
      strings.add("Java");
      strings.add("is");
      strings.add("cool");
 
-     String message = String.join(" ", strings);
-     // На экране: "Java is cool"
----------------------------------------------------------
+     String message = String.join(" ", strings); // На экране: "Java is cool"
+```
+
 или
----------------------------------------------------------
+
+```java
      Set<String> strings = new LinkedHashSet<>();
 
      strings.add("Java");
@@ -129,23 +122,37 @@ NullPointerException - если разделитель или элементы �
      strings.add("very");
      strings.add("cool");
 
-     String message = String.join("-", strings);
-     // На экране: "Java-is-very-cool"
----------------------------------------------------------
+     String message = String.join("-", strings); // На экране: "Java-is-very-cool"
+```
 
-Параметры:
-delimiter - символ или последовательность символов, которая
-            используется для разделения каждого из элементов
-            в результирующей строке;
-elements - Iterable объект, элементы которого будут объединены.
+**Параметры:**
+- delimiter - символ или последовательность символов, которая используется для разделения каждого из элементов в результирующей строке;
+- elements - Iterable объект, элементы которого будут объединены.
 
-Возвращает: новую строку, состоящую из аргумента elements разделенных
-            (объединенных) символом delimiter
-Исключения: NullPointerException - если разделитель или элементы имеют
-                                   значение null
+**Возвращает:**  новую строку, состоящую из аргумента elements разделенных (объединенных) символом delimiter
 
--------------------------------------------------------------------------
-Более подробно см.:
-- https://docs.oracle.com/javase/8/docs/api/java/lang/String.html
-- https://docs.oracle.com/javase/8/docs/api/java/util/StringJoiner.html
--------------------------------------------------------------------------
+**Исключения:** NullPointerException - если разделитель или элементы имеют значение null
+
+---
+**Более подробно см.:**
+- [Class String](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+- [Class StringJoiner](https://docs.oracle.com/javase/8/docs/api/java/util/StringJoiner.html)
+
+---
+**Доп. материалы:**
+- []()
+- []()
+- []()
+- []()
+- []()
+- []()
+- []()
+- []()
+- []()
+- []()
+- []()
+- []()
+- []()
+- []()
+- []()
+- []()
