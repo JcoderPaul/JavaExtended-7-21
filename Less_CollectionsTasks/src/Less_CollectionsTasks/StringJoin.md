@@ -20,7 +20,7 @@
       implements Serializable, Comparable<String>, CharSequence
 ```
 
-Класс String представляет собой строковые представления символов. Все строковые литералы в программах на Java, такие как `<string>` "abc", реализованы как экземпляры этого класса.
+Класс String представляет собой строковые представления символов. Все строковые литералы в программах на Java, такие как "abc", реализованы как экземпляры этого класса.
 Строки являются константами; их значения нельзя изменить после создания. Строчные буферы поддерживают изменяемые строки. Поскольку объекты типа String являются неизменяемыми, их 
 можно совместно использовать. 
 
@@ -140,19 +140,38 @@ A String представляет собой строку в формате UTF-
 
 ---
 **Доп. материалы:**
-- []()
-- []()
-- []()
-- []()
-- []()
-- []()
-- []()
-- []()
-- []()
-- []()
-- []()
-- []()
-- []()
-- []()
-- []()
-- []()
+- [Java String join() with examples](https://www.geeksforgeeks.org/java/java-string-join-examples/)
+- [Java String join() Method](https://codegym.cc/groups/posts/java-string-join-method)
+- [Java String join()](https://www.programiz.com/java-programming/library/string/join)
+- [Master the Java String join() Method: A 2025 Guide with Examples & Best Practices](https://dev.to/satyam_gupta_0d1ff2152dcc/master-the-java-string-join-method-a-2025-guide-with-examples-best-practices-2oem)
+- [Java’s String.join() Method Explained](https://medium.com/@AlexanderObregon/javas-string-join-method-explained-77e1503095ec)
+- [Java - String join() method](https://www.tutorialspoint.com/java/lang/string_join.htm)
+- [Java String join() method](https://beginnersbook.com/2017/10/java-string-join-method/)
+- [Java String join() Method with Examples](https://data-flair.training/blogs/java-string-join-method/)
+- [Java String join() Method with Examples](https://techvidvan.com/tutorials/java-string-join-method/)
+- [Java String Methods with Examples (contains, equals, substring, join)](https://www.3university.io/learn/java-string-methods/)
+- [Java 8 StringJoiner, String.join() And Collectors.joining()](https://javaconceptoftheday.com/java-8-stringjoiner-string-join-collectors-joining/)
+- [Основные операции со строками](https://metanit.com/java/tutorial/7.2.php)
+- [10 Examples of Joining String in Java - String.join vs StringJoiner](https://javarevisited.blogspot.com/2016/06/10-examples-of-joining-string-in-java-8.html)
+- [Java StringJoiner](https://www.baeldung.com/java-string-joiner)
+- [Java StringJoiner: Join Strings With a Delimiter and Prefix](https://howtodoinjava.com/java/string/java8-stringjoiner-example/)
+- [Java String join() Method](https://www.w3schools.com/java/ref_string_join.asp)
+
+---
+**Авторы на Medium:**
+- [Alexander Obregon](https://medium.com/@AlexanderObregon)
+- [Aditya Harendra Mall](https://medium.com/@adityaharendramall)
+- [Pratik T](https://medium.com/@pratik.941)
+- [Alex Klimenko](https://medium.com/@alxkm)
+- [Oleksandr Klymenko GitHub](https://github.com/alxkm)
+- [Tsvetomir Denchev](https://medium.com/@tsden)
+- [Yodgorbek Komilov](https://medium.com/@YodgorbekKomilo)
+
+---
+**Авторы на DEV.TO**
+- [Mohammed mhanna](https://dev.to/mohamad_mhana)
+- [CodeGym](https://dev.to/codegym_cc)
+
+---
+**Авторы на JavaConceptOfTheDay.com**
+- [pramodbablad](https://javaconceptoftheday.com/author/pramodbablad/)
