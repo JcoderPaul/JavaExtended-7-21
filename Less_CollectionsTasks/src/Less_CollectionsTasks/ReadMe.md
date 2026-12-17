@@ -2,7 +2,7 @@
 
 **1.** Написать метод, который принимает целочисленный список и возвращает целочисленный список только с нечетными значениями.
 
-[Less_CollectionsTasks_1](./Less_CollectionsTasks_1)
+[Less_CollectionsTasks_1](./Less_CollectionsTasks_1.java)
 
 ---
 **2.** Написать метод `countUnique`, который принимает список целочисленных значений в качестве параметра и возвращает количество уникальных целых чисел в этом списке. 
@@ -14,7 +14,7 @@
 [-3, 5, -8, 23, 5, -3, 53, 2, 51, -8, 3, 9] -> На экран (вернет): 9
 ```
 
-**[Less_CollectionsTasks_2](./Less_CollectionsTasks_2)**
+**[Less_CollectionsTasks_2](./Less_CollectionsTasks_2.java)**
 
 ---
 **3.** Написать метод `isUnique`, который принимает `Map<String, String> myBase`, и возвращает `true`, если каждому ключу `K` соответствует свое уникальное значение `V`.
@@ -26,7 +26,7 @@
 {Richard = Parker, Mary = Parker, Monica = Fury, Nicholas = Fury} <-> false
 ```
 
-**[Less_CollectionsTasks_3](./Less_CollectionsTasks_3)**
+**[Less_CollectionsTasks_3](./Less_CollectionsTasks_3.java)**
 
 ---
 **4.** Сложить два многочлена заданной степени, если коэффициенты многочлена хранятся в объекте `HashMap` в виде:
@@ -48,4 +48,4 @@ K   V         K   V
 Результат (вывод на экран): 2x^7 + x^6 + 6x^4 + 4x^2 + 8x^1 + 10
 ```
 
-**[Less_CollectionsTasks_4](./Less_CollectionsTasks_4)**
+**[Less_CollectionsTasks_4](./Less_CollectionsTasks_4.java)**
